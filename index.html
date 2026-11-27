@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>JW Coffee · Soto, Sop &amp; Kopi di Jl. Dusun Sunda</title>
+  <meta name="description" content="Tujuh pilihan soto, sembilan sop kaldu asli, makanan, kopi, dan teh teko di JW Coffee, Jl. Dusun Sunda. Susun pesanan langsung ke WhatsApp.">
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Langsung ke isi utama</a>
+
+  <header class="global-nav">
+    <div class="nav-inner">
+      <a class="nav-brand" href="#top" aria-label="JW Coffee, kembali ke atas">JW Coffee</a>
+
+      <nav class="nav-menu" aria-label="Navigasi utama">
+        <ul class="nav-links" id="nav-list">
+          <li><a href="#soto">Soto</a></li>
+          <li><a href="#unggulan">Sop &amp; Brew</a></li>
+          <li><a href="#menu">Menu Lengkap</a></li>
+          <li><a href="#lokasi">Lokasi</a></li>
+        </ul>
+      </nav>
+
+      <div class="nav-actions">
+        <button type="button" class="btn-bag order-trigger" data-open-order>
+          <span>Pesanan</span>
+          <span class="bag-badge" data-order-count>0</span>
+        </button>
+        <button type="button" class="nav-toggle" aria-expanded="false" aria-controls="nav-list">Menu</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero-stage" id="top" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <h1 id="hero-title">Soto &amp; Sop.<span class="hero-subline">Hangat setiap hari di JW&nbsp;Coffee.</span></h1>
+        <p class="hero-lead">Tujuh racikan soto mulai Rp20.000, sembilan sop kaldu asli, kopi, dan teh teko di Jl. Dusun Sunda.</p>
+        <div class="cta-row">
+          <a class="btn btn-blue" href="#menu">Lihat daftar menu</a>
+          <a class="btn btn-outline-dark" href="https://wa.me/6281362341111?text=Halo%20JW%20Coffee%2C%20saya%20mau%20pesan." target="_blank" rel="noopener">Pesan lewat WhatsApp</a>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="assets/soto-hero.jpg" alt="Semangkuk soto hangat dengan kaldu kunyit keemasan, irisan daging, telur, dan jeruk nipis" width="1376" height="768" fetchpriority="high">
+      </figure>
+    </section>
+
+    <section class="soto-stage" id="soto" aria-labelledby="soto-title">
+      <div class="container soto-split">
+        <figure class="soto-figure reveal">
+          <img src="assets/soto-spotlight.jpg" alt="Sajian soto daging sapi lengkap dengan sambal merah, jeruk, dan emping di atas meja terang" width="1200" height="896" loading="lazy">
+        </figure>
+        <div class="soto-detail reveal">
+          <h2 id="soto-title">Tujuh pilihan soto.</h2>
+          <p class="section-lead">Dari soto ayam Rp20.000 sampai soto daging kambing Rp45.000. Ketuk harga untuk langsung memasukkan ke pesanan.</p>
+          <ul class="soto-quick-list" data-soto-quick aria-label="Pilihan cepat menu soto">
+            <li><span>Soto Ayam</span><span class="num">Rp20.000</span></li>
+            <li><span>Soto Paru</span><span class="num">Rp25.000</span></li>
+            <li><span>Soto Babat</span><span class="num">Rp25.000</span></li>
+            <li><span>Soto Campur Tanpa Daging</span><span class="num">Rp25.000</span></li>
+            <li><span>Soto Daging Sapi</span><span class="num">Rp30.000</span></li>
+            <li><span>Soto Campur Pakai Daging</span><span class="num">Rp30.000</span></li>
+            <li><span>Soto Daging Kambing</span><span class="num">Rp45.000</span></li>
+          </ul>
+          <div class="inline-links">
+            <button type="button" class="link-action" data-jump-cat="soto">Buka kategori soto di katalog</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="promo-grid" id="unggulan" aria-label="Sorotan sop dan minuman JW Coffee">
+      <article class="promo-tile tile-dark reveal" aria-labelledby="tile-sop-title">
+        <div class="tile-copy">
+          <h2 id="tile-sop-title">Sop Kaldu Asli.</h2>
+          <p>Sembilan pilihan dari sop ayam Rp20.000, sop iga &amp; tunjang sapi Rp45.000, sop kepala salmon Rp80.000, hingga kepala kambing besar Rp120.000.</p>
+          <div class="cta-row">
+            <button type="button" class="btn btn-outline-dark" data-jump-cat="sop">Lihat 9 menu sop</button>
+          </div>
+        </div>
+        <figure class="tile-figure">
+          <img src="assets/sop-iga.jpg" alt="Semangkuk sop iga sapi hangat dengan kuah kaldu bening, wortel, dan daun seledri" width="1200" height="896" loading="lazy">
+        </figure>
+      </article>
+
+      <article class="promo-tile tile-light reveal" aria-labelledby="tile-brew-title">
+        <div class="tile-copy">
+          <h2 id="tile-brew-title">JW Brew &amp; Teh Teko.</h2>
+          <p>13 racikan kopi panas &amp; dingin termasuk sanger dan kopi susu gula aren. Teh bunga telang, krisan, dan sere jahe dalam teko gratis 1x refill.</p>
+          <div class="cta-row">
+            <button type="button" class="btn btn-blue" data-jump-cat="nonkopi">Lihat teh &amp; non-kopi</button>
+            <button type="button" class="btn btn-outline-light" data-jump-cat="kopi">Menu kopi</button>
+          </div>
+        </div>
+        <figure class="tile-figure">
+          <img src="assets/kopi-teh.jpg" alt="Teko kaca teh bunga telang biru berdampingan dengan segelas es kopi susu gula aren" width="1200" height="896" loading="lazy">
+        </figure>
+      </article>
+    </section>
+
+    <section class="catalog-stage" id="menu" aria-labelledby="menu-title">
+      <div class="container">
+        <div class="catalog-header">
+          <div>
+            <h2 id="menu-title">Daftar Menu Lengkap.</h2>
+            <p class="catalog-sub">Harga sesuai menu cetak JW Coffee. Pembelian ayam bakar, ayam penyet, dan ayam geprek sudah termasuk nasi.</p>
+          </div>
+        </div>
+
+        <div class="catalog-toolbar">
+          <div class="segmented-tabs" role="tablist" aria-label="Kategori menu" data-tabs>
+            <button type="button" role="tab" id="tab-semua" aria-selected="true" aria-controls="menu-panel" data-cat="semua">Semua</button>
+            <button type="button" role="tab" id="tab-soto" aria-selected="false" aria-controls="menu-panel" data-cat="soto" tabindex="-1">Soto</button>
+            <button type="button" role="tab" id="tab-sop" aria-selected="false" aria-controls="menu-panel" data-cat="sop" tabindex="-1">Sop</button>
+            <button type="button" role="tab" id="tab-makanan" aria-selected="false" aria-controls="menu-panel" data-cat="makanan" tabindex="-1">Makanan</button>
+            <button type="button" role="tab" id="tab-kopi" aria-selected="false" aria-controls="menu-panel" data-cat="kopi" tabindex="-1">Kopi</button>
+            <button type="button" role="tab" id="tab-nonkopi" aria-selected="false" aria-controls="menu-panel" data-cat="nonkopi" tabindex="-1">Non-kopi &amp; Teh</button>
+          </div>
+
+          <div class="search-box">
+            <label for="menu-search">Cari menu</label>
+            <input id="menu-search" type="search" placeholder="Cari: kambing, sanger, telang" autocomplete="off">
+          </div>
+        </div>
+
+        <div id="menu-panel" role="tabpanel" aria-labelledby="tab-semua">
+          <p class="menu-status" data-menu-status role="status" aria-live="polite">Memuat daftar menu...</p>
+          <ul class="spec-menu-list" data-menu-list></ul>
+          <noscript>
+            <p class="state-box">Daftar menu interaktif memerlukan JavaScript. Hubungi WhatsApp <a href="https://wa.me/6281362341111">0813 6234 1111</a> untuk memesan langsung.</p>
+          </noscript>
+        </div>
+      </div>
+    </section>
+
+    <section class="visit-stage" id="lokasi" aria-labelledby="visit-title">
+      <div class="container visit-grid">
+        <div class="visit-info reveal">
+          <h2 id="visit-title">Kunjungi JW&nbsp;Coffee.</h2>
+          <p class="section-lead">Makan hangat di tempat atau pesan lebih dulu lewat WhatsApp supaya langsung disiapkan.</p>
+          <dl class="spec-facts">
+            <div>
+              <dt>Alamat</dt>
+              <dd>Jl. Dusun Sunda</dd>
+            </div>
+            <div>
+              <dt>Jam operasional</dt>
+              <dd>Konfirmasi jam buka hari ini lewat WhatsApp sebelum berkunjung.</dd>
+            </div>
+          </dl>
+          <a class="btn btn-outline-light" href="https://www.google.com/maps/search/?api=1&amp;query=JW%20Coffee%20Jl.%20Dusun%20Sunda" target="_blank" rel="noopener">Buka di Google Maps</a>
+        </div>
+
+        <div class="wa-card reveal">
+          <h3>Pesan Langsung ke Dapur</h3>
+          <p class="muted">Pilih menu di atas untuk membuat rincian pesanan otomatis, atau hubungi salah satu nomor resmi JW Coffee berikut.</p>
+          <ul class="wa-numbers">
+            <li>
+              <span>WhatsApp 1</span>
+              <a class="num" href="https://wa.me/6281362341111" target="_blank" rel="noopener">0813 6234 1111</a>
+            </li>
+            <li>
+              <span>WhatsApp 2</span>
+              <a class="num" href="https://wa.me/6282299341111" target="_blank" rel="noopener">0822 9934 1111</a>
+            </li>
+          </ul>
+          <button type="button" class="btn btn-blue btn-block" data-open-order>Buka Ringkasan Pesanan</button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p><strong>JW Coffee</strong> · Jl. Dusun Sunda · WhatsApp <a href="https://wa.me/6281362341111" target="_blank" rel="noopener">0813 6234 1111</a> / <a href="https://wa.me/6282299341111" target="_blank" rel="noopener">0822 9934 1111</a></p>
+      <a href="#top">Kembali ke atas</a>
+    </div>
+  </footer>
+
+  <div class="order-bar" data-order-bar hidden>
+    <button type="button" class="order-bar-btn" data-open-order>
+      <span data-order-bar-summary>0 item</span>
+      <span class="order-bar-cta">Lihat Pesanan</span>
+    </button>
+  </div>
+
+  <dialog class="order-dialog" aria-labelledby="order-title" data-order-dialog>
+    <div class="order-head">
+      <h2 id="order-title">Ringkasan Pesanan</h2>
+      <button type="button" class="icon-btn" aria-label="Tutup pesanan" data-close-order>
+        <svg aria-hidden="true" width="18" height="18" viewBox="0 0 20 20"><path d="M5 5l10 10M15 5L5 15" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+      </button>
+    </div>
+
+    <div class="order-body">
+      <div class="state-box" data-order-empty>
+        <p>Belum ada menu yang dipilih. Ketuk harga pada daftar menu untuk menyusun pesanan ke WhatsApp.</p>
+        <button type="button" class="btn btn-blue" data-close-order data-goto-menu>Pilih dari Daftar Menu</button>
+      </div>
+
+      <div data-order-filled hidden>
+        <ul class="order-lines" data-order-lines></ul>
+        <div class="order-total">
+          <span>Estimasi Total</span>
+          <span class="num" data-order-total>Rp0</span>
+        </div>
+
+        <div class="field">
+          <label for="order-name">Nama pemesan (opsional)</label>
+          <input id="order-name" type="text" autocomplete="name" placeholder="Nama Anda">
+        </div>
+        <div class="field">
+          <label for="order-note">Catatan pesanan (opsional)</label>
+          <textarea id="order-note" rows="2" placeholder="Contoh: makan di tempat, bungkus, kuah dipisah"></textarea>
+        </div>
+
+        <div class="order-actions">
+          <a class="btn btn-blue btn-block" data-send-wa href="#" target="_blank" rel="noopener">Kirim ke WhatsApp 0813 6234 1111</a>
+          <button type="button" class="btn btn-outline-light btn-block" data-copy-order>Salin Teks Pesanan</button>
+          <button type="button" class="link-danger" data-clear-order>Kosongkan pesanan</button>
+        </div>
+        <p class="feedback" data-order-feedback role="status" aria-live="polite"></p>
+      </div>
+    </div>
+  </dialog>
+</body>
+</html>
